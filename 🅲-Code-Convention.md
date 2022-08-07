@@ -1,6 +1,4 @@
-# <img width="60" alt="image" src="https://i.imgur.com/UEWMLyM.png"> liveOn
-
-## 🛠 Developement Environment
+# 🛠 Developement Environment
 
 |Environment|Version|
 |:-:|:-:|
@@ -12,9 +10,9 @@
 <br>
 
 
-## 🐈‍⬛ Git
+# 🐈‍⬛ Git
 
-### 1️⃣ Git branching Strategy
+## 1️⃣ Git branching Strategy
 
 - main (main branch)
     - develop (dev branch)
@@ -37,7 +35,7 @@
 
 <br>
 
-### 2️⃣ Commit convention
+## 2️⃣ Commit convention
 
 |Tag|For|
 |:-:|:-:|
@@ -57,7 +55,7 @@
 
 <br>
 
-### 3️⃣ gitignore
+## 3️⃣ gitignore
 
 - .DS_Store
 - xcuserdata/
@@ -65,7 +63,7 @@
 <br>
 <br>
 
-## ⌨️ Code convention
+# ⌨️ Code convention
 
 - Variable Name
     - lowerCamelCase
