@@ -6,6 +6,9 @@
 - 브랜치명은 ‘/‘ 뒤에 [이슈번호]-[영어로 어떤 story인지 표현(띄어쓰기는 -로 통일)] (ex. feature/12-Refactoring-Calendar)
 <br>
 
+- Xcode Project 내에서 MVVM 관련 파일 생성 시 [blahblahViewModel] 처럼 파일 이름 짓기 (혼선 방지용)
+<br>
+
 - 이슈는 백로그의 Story 단위로 만들기
 - 이슈 만들 때 프로젝트 선택해두기
 - 이슈 만들 때 assignee 본인 설정
