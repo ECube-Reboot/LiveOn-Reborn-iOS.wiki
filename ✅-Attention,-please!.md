@@ -1,4 +1,4 @@
-## 주의사항
+# 주의사항
 
 - Code Convention은 HackMD 혹은 Wiki 참고
 
